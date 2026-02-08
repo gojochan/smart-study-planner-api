@@ -4,7 +4,7 @@ def get_db_connection():
     return mysql.connector.connect(
         host="localhost",
         user="root",          # change if needed
-        password="ishita@sunflower",
+        password="password",
         database="smart_study_planner"
     )
 
